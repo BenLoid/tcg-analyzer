@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/docs/" />
+  <Project Path="src/TcgAnalyzer.Cli/TcgAnalyzer.Cli.csproj" />
+  <Project Path="src/TcgAnalyzer.Core/TcgAnalyzer.Core.csproj" Id="5819c3d0-0308-4ae2-9775-ae43b6902c12" />
+  <Project Path="tests/TcgAnalyzer.Tests/TcgAnalyzer.Tests.csproj" />
+</Solution>
