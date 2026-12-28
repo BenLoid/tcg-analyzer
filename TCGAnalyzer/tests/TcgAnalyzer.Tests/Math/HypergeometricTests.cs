@@ -20,6 +20,26 @@ public sealed class HypergeometricTests
     }
 
     [Fact]
+    public void Zero_Behaviour()
+    {
+        Assert.Equal(1.0, HypergeometricCalculator.ProbabilityExact(60, 4, 0, 0));
+        Assert.Equal(0.0, HypergeometricCalculator.ProbabilityExact(60, 4, 0, 1));
+        Assert.Equal(1.0, HypergeometricCalculator.ProbabilityExact(60, 4, 1, 0));
+        Assert.Equal(1.0, HypergeometricCalculator.ProbabilityExact(0, 4, 0, 0));
+        Assert.Equal(0.0, HypergeometricCalculator.ProbabilityExact(0, 4, 0, 1));
+        Assert.Equal(1.0, HypergeometricCalculator.ProbabilityExact(60, 0, 1, 0));
+        Assert.Equal(0.0, HypergeometricCalculator.ProbabilityExact(60, 4, 0, 1));
+
+        Assert.Equal(1.0, HypergeometricCalculator.ProbabilityAtLeast(60, 4, 0, 0));
+        Assert.Equal(0.0, HypergeometricCalculator.ProbabilityAtLeast(60, 4, 0, 1));
+        Assert.Equal(1.0, HypergeometricCalculator.ProbabilityAtLeast(60, 4, 1, 0));
+        Assert.Equal(1.0, HypergeometricCalculator.ProbabilityAtLeast(0, 4, 0, 0));
+        Assert.Equal(0.0, HypergeometricCalculator.ProbabilityAtLeast(0, 4, 0, 1));
+        Assert.Equal(1.0, HypergeometricCalculator.ProbabilityAtLeast(60, 0, 1, 0));
+        Assert.Equal(0.0, HypergeometricCalculator.ProbabilityAtLeast(60, 4, 0, 1));
+    }
+
+    [Fact]
     public void ProbabilityExact_ImpossibleOutcomes_ReturnZero()
     {
         // Asking for more copies than exist in the deck
